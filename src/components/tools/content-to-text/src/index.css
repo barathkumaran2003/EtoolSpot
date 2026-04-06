@@ -1,0 +1,135 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tw-animate-css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Apple + Stripe Premium Aesthetic - Dark Mode First */
+  --background: 240 25% 4.5%; /* #09090f approx */
+  --foreground: 0 0% 100%;
+  
+  --border: 0 0% 100% / 0.08;
+  --input: 0 0% 100% / 0.08;
+  --ring: 252 96% 67%; /* #7c5cfc */
+
+  --card: 0 0% 100% / 0.03;
+  --card-foreground: 0 0% 100%;
+  --card-border: 0 0% 100% / 0.06;
+
+  --popover: 240 25% 6%;
+  --popover-foreground: 0 0% 100%;
+  --popover-border: 0 0% 100% / 0.08;
+
+  --primary: 252 96% 67%; /* #7c5cfc */
+  --primary-foreground: 0 0% 100%;
+
+  --secondary: 0 0% 100% / 0.05;
+  --secondary-foreground: 0 0% 100%;
+
+  --muted: 0 0% 100% / 0.05;
+  --muted-foreground: 0 0% 100% / 0.55;
+
+  --accent: 280 85% 65%;
+  --accent-foreground: 0 0% 100%;
+
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 100%;
+
+  --radius: 16px;
+}
+
+.light {
+  --background: 0 0% 99%;
+  --foreground: 240 25% 4.5%;
+  
+  --border: 240 5% 90%;
+  --input: 240 5% 90%;
+  --ring: 252 96% 67%;
+
+  --card: 0 0% 100%;
+  --card-foreground: 240 25% 4.5%;
+  --card-border: 240 5% 90%;
+
+  --popover: 0 0% 100%;
+  --popover-foreground: 240 25% 4.5%;
+  --popover-border: 240 5% 90%;
+
+  --primary: 252 96% 67%;
+  --primary-foreground: 0 0% 100%;
+
+  --secondary: 240 5% 96%;
+  --secondary-foreground: 240 25% 4.5%;
+
+  --muted: 240 5% 96%;
+  --muted-foreground: 240 25% 4.5% / 0.55;
+
+  --accent: 280 85% 60%;
+  --accent-foreground: 0 0% 100%;
+
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 100%;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-sans antialiased bg-background text-foreground;
+    /* Subtle animated gradient background */
+    background-image: 
+      radial-gradient(circle at 15% 50%, rgba(124, 92, 252, 0.06), transparent 40%),
+      radial-gradient(circle at 85% 30%, rgba(167, 139, 250, 0.06), transparent 40%);
+    background-attachment: fixed;
+  }
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-white/[0.03] backdrop-blur-2xl border border-white/[0.08] shadow-2xl;
+    box-shadow: 0 24px 40px -12px rgba(0, 0, 0, 0.3);
+  }
+  
+  .glass-panel {
+    @apply bg-background/60 backdrop-blur-2xl border-r border-white/[0.06];
+  }
+
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-primary to-accent;
+  }
+  
+  .card-hover {
+    @apply transition-all duration-300 ease-out;
+  }
+  .card-hover:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 32px 50px -12px rgba(0, 0, 0, 0.4);
+    @apply border-white/[0.12];
+  }
+
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-white/10 rounded-full border border-white/5;
+}
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-white/20;
+}

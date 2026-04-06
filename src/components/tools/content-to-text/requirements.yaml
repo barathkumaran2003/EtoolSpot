@@ -1,0 +1,25 @@
+packages:
+  "tesseract.js": "OCR for image text extraction"
+  "pdfjs-dist": "PDF text extraction"
+  "react-dropzone": "Drag & drop file uploads"
+  "html2canvas": "Export document preview as image"
+  "jspdf": "Download extracted document as PDF"
+  "uuid": "Unique document IDs"
+  "framer-motion": "Smooth page transitions and micro-interactions"
+  "react-color": "Color pickers for document customization"
+  "@types/react-color": "Types for react-color"
+  "@types/uuid": "Types for uuid"
+  "date-fns": "Formatting dates in history and dashboard"
+
+images:
+  - path: "artifacts/content-to-text/public/images/glass-bg.png"
+    description: "Deep dark indigo and purple abstract gradient mesh with soft glassmorphism light leaks, very subtle and premium, suitable for a dark mode SaaS dashboard background"
+    aspect_ratio: "16:9"
+  - path: "artifacts/content-to-text/public/images/empty-state.png"
+    description: "Minimalist 3D illustration of a floating glass document or paper with glowing purple and blue magical particles around it, dark background, premium tech style"
+    aspect_ratio: "1:1"
+
+notes:
+  - "App is purely frontend-driven, utilizing LocalStorage for all persistence."
+  - "PDF.js worker is configured to use unpkg CDN to avoid complex Vite worker setup issues in this environment."
+  - "Audio/Video extraction relies on Web Speech API for dictation, or simulates extraction for uploaded media files as true client-side media processing without a backend requires heavy WASM libraries not suitable for this quick prototype."
