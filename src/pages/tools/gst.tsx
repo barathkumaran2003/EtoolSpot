@@ -43,18 +43,18 @@ export default function GSTCalculator() {
   };
 
   return (
-    <div className="min-h-screen bg-[#f3f4f6] flex flex-col items-center justify-center px-4">
+    <div className="mx-auto flex w-full max-w-4xl flex-col items-center px-4 py-8">
 
       {/* TITLE */}
       <h1 className="text-4xl font-bold mb-3 text-center">
         GST Calculator
       </h1>
 
-      <p className="text-gray-500 mb-8 text-center">
+      <p className="mb-8 text-center text-gray-500">
         Generate GST invoice and download as PDF
       </p>
 
-      <div className="bg-white shadow-xl rounded-2xl p-8 w-full max-w-3xl">
+      <div className="w-full max-w-3xl rounded-2xl bg-white p-8 shadow-xl">
 
         {/* TOGGLE */}
         <div className="flex justify-center mb-6">

@@ -2,10 +2,11 @@ import TopBar from "@/components/layout/TopBar";
 
 export default function MainLayout({ children }: any) {
   return (
-    <div className="min-h-screen bg-gray-50 dark:bg-[#020617]">
+    <div className="app-shell min-h-screen">
+      <div className="app-noise" />
       <TopBar />
 
-      <div className="max-w-6xl mx-auto px-4 py-8">
+      <div className="mx-auto max-w-7xl px-4 pb-12 pt-6 sm:px-6 lg:px-8">
         {children}
       </div>
     </div>

@@ -69,9 +69,9 @@ export default {
         xs: "0 1px 2px 0 rgb(0 0 0 / 0.05)",
       },
       fontFamily: {
-        sans: ["Manrope", "sans-serif"],
-        body: ["Manrope", "sans-serif"],
-        display: ["Plus Jakarta Sans", "sans-serif"],
+        sans: ["Inter", "sans-serif"],
+        body: ["Inter", "sans-serif"],
+        display: ["Poppins", "Inter", "sans-serif"],
       },
       keyframes: {
         "accordion-down": {
