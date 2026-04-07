@@ -63,7 +63,7 @@ export default function TopBar() {
               </div>
             )}
           </div> */}
-
+          <button onClick={() => navigate("/tool/text")}>Text</button>
           <button onClick={() => navigate("/tool/privacy")}>Security</button>
           <button onClick={() => navigate("/tool/unlock")}>Unlock</button>
           <button onClick={() => navigate("/tool/gst")}>GST</button>
