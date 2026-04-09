@@ -38,16 +38,21 @@ export default function TopBar() {
 
   return (
     <header className="sticky top-0 z-50 px-4 pt-4 sm:px-6 lg:px-8">
-      <div className="glass-panel mx-auto flex max-w-7xl items-center justify-between rounded-[24px] px-4 py-3 sm:px-6">
+      <div className="glass-panel mx-auto flex max-w-7xl items-center justify-between rounded-[26px] border-white/15 bg-white/55 px-4 py-3 sm:px-6 dark:bg-white/5">
         <button
           onClick={() => go("/")}
-          className="flex items-center rounded-2xl px-2 py-1 text-left transition hover:bg-white/40 dark:hover:bg-white/5"
+          className="flex items-center gap-0 rounded-2xl px-2 py-1 text-left transition hover:bg-white/10"
         >
           <img
-            src={`${import.meta.env.BASE_URL}images/logo.png`}
+            src={`${import.meta.env.BASE_URL}kodmex-logo.png`}
             alt="eTOOLspot"
             className="h-12 w-auto sm:h-14"
           />
+          <span className="hidden items-baseline text-[1.75rem] font-black tracking-[-0.06em] sm:inline-flex">
+            <span className="text-[#1357d6]">e</span>
+            <span className="text-[#ff9f1a]">TOOL</span>
+            <span className="text-[#1357d6]">spot</span>
+          </span>
         </button>
 
         <nav className="hidden flex-1 items-center justify-center gap-1 overflow-x-auto px-4 md:flex">
@@ -55,7 +60,7 @@ export default function TopBar() {
             <button
               key={href}
               onClick={() => go(href)}
-              className="whitespace-nowrap rounded-xl px-3 py-2 text-sm font-medium text-muted-foreground transition hover:bg-white/50 hover:text-foreground dark:hover:bg-white/5"
+              className="whitespace-nowrap rounded-xl px-3 py-2 text-sm font-medium text-muted-foreground transition hover:bg-white/10 hover:text-foreground"
             >
               {label}
             </button>
@@ -65,7 +70,7 @@ export default function TopBar() {
         <div className="flex items-center gap-2">
           <button
             onClick={toggleTheme}
-            className="glass-panel flex h-11 w-11 items-center justify-center rounded-2xl text-muted-foreground transition hover:text-foreground"
+            className="signal-chip flex h-11 w-11 items-center justify-center rounded-2xl text-muted-foreground transition hover:text-foreground"
             aria-label="Toggle theme"
             type="button"
           >
@@ -73,7 +78,7 @@ export default function TopBar() {
           </button>
           <button
             onClick={() => go("/login")}
-            className="hidden rounded-xl px-4 py-2 text-sm font-medium text-muted-foreground transition hover:bg-white/50 hover:text-foreground dark:hover:bg-white/5 sm:block"
+            className="hidden rounded-xl px-4 py-2 text-sm font-medium text-muted-foreground transition hover:bg-white/10 hover:text-foreground sm:block"
             type="button"
           >
             Login
@@ -87,7 +92,7 @@ export default function TopBar() {
           </button>
           <button
             onClick={() => setMobileOpen((value) => !value)}
-            className="glass-panel flex h-11 w-11 items-center justify-center rounded-2xl text-muted-foreground md:hidden"
+            className="signal-chip flex h-11 w-11 items-center justify-center rounded-2xl text-muted-foreground md:hidden"
             aria-label="Toggle navigation"
             type="button"
           >
@@ -97,13 +102,13 @@ export default function TopBar() {
       </div>
 
       {mobileOpen && (
-        <div className="glass-panel mx-auto mt-3 max-w-7xl rounded-[24px] p-3 md:hidden">
+        <div className="glass-panel mx-auto mt-3 max-w-7xl rounded-[24px] border-white/15 bg-white/55 p-3 md:hidden dark:bg-white/5">
           <div className="grid gap-2">
             {navItems.map(({ label, href, icon: Icon }) => (
               <button
                 key={href}
                 onClick={() => go(href)}
-                className="flex items-center gap-3 rounded-2xl px-4 py-3 text-sm font-medium text-foreground transition hover:bg-white/50 dark:hover:bg-white/5"
+                className="flex items-center gap-3 rounded-2xl px-4 py-3 text-sm font-medium text-foreground transition hover:bg-white/10"
                 type="button"
               >
                 <span className="tool-icon-chip flex h-9 w-9 items-center justify-center rounded-xl text-primary">

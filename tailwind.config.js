@@ -69,9 +69,9 @@ export default {
         xs: "0 1px 2px 0 rgb(0 0 0 / 0.05)",
       },
       fontFamily: {
-        sans: ["Inter", "sans-serif"],
-        body: ["Inter", "sans-serif"],
-        display: ["Poppins", "Inter", "sans-serif"],
+        sans: ["Manrope", "\"SF Pro Text\"", "sans-serif"],
+        body: ["Manrope", "\"SF Pro Text\"", "sans-serif"],
+        display: ["\"Space Grotesk\"", "Manrope", "sans-serif"],
       },
       keyframes: {
         "accordion-down": {

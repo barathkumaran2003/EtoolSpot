@@ -59,7 +59,7 @@ export function ProtectedLayout({ children }: { children: React.ReactNode }) {
         >
           {/* Logo */}
           <div className={cn("flex items-center gap-3 px-5 py-5 border-b border-border/60", collapsed && "justify-center px-0")}>
-            <img src={`${import.meta.env.BASE_URL}images/logo.png`} alt="Logo" className="w-8 h-8 shrink-0" />
+            <img src={`${import.meta.env.BASE_URL}kodmex-logo.png`} alt="Logo" className="w-8 h-8 shrink-0" />
             {!collapsed && (
               <span className="font-display font-bold text-lg text-primary truncate">Etoolspot</span>
             )}
@@ -121,7 +121,7 @@ export function ProtectedLayout({ children }: { children: React.ReactNode }) {
             >
               <div className="flex items-center justify-between px-5 py-4 border-b border-border/60">
                 <div className="flex items-center gap-2">
-                  <img src={`${import.meta.env.BASE_URL}images/logo.png`} alt="Logo" className="w-7 h-7" />
+                  <img src={`${import.meta.env.BASE_URL}kodmex-logo.png`} alt="Logo" className="w-7 h-7" />
                   <span className="font-display font-bold text-primary">Etoolspot</span>
                 </div>
                 <button onClick={() => setMobileOpen(false)} className="text-muted-foreground hover:text-foreground">

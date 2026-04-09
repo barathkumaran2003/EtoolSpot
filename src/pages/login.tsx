@@ -46,7 +46,7 @@ export default function Login() {
         style={{ background: "linear-gradient(135deg, hsl(var(--primary) / 0.12), hsl(var(--accent) / 0.08))" }}>
         <div className="absolute inset-0 orb-primary rounded-full blur-3xl opacity-30 pointer-events-none" />
         <div className="relative text-center px-12">
-          <img src={`${import.meta.env.BASE_URL}images/logo.png`} alt="Logo" className="w-20 h-20 mx-auto mb-6" />
+          <img src={`${import.meta.env.BASE_URL}kodmex-logo.png`} alt="Logo" className="w-20 h-20 mx-auto mb-6" />
           <h2 className="text-3xl font-extrabold text-foreground mb-3">Welcome to Etoolspot</h2>
           <p className="text-muted-foreground leading-relaxed max-w-sm">
             The all-in-one platform for modern developers and creators. Build, convert, generate and automate.
@@ -72,7 +72,7 @@ export default function Login() {
         >
           {/* Mobile logo */}
           <div className="lg:hidden text-center mb-8">
-            <img src={`${import.meta.env.BASE_URL}images/logo.png`} alt="Logo" className="w-12 h-12 mx-auto mb-3" />
+            <img src={`${import.meta.env.BASE_URL}kodmex-logo.png`} alt="Logo" className="w-12 h-12 mx-auto mb-3" />
             <span className="font-display font-bold text-xl text-primary">Etoolspot</span>
           </div>
 

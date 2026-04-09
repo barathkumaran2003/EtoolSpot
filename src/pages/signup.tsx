@@ -46,7 +46,7 @@ export default function Signup() {
         style={{ background: "linear-gradient(135deg, hsl(var(--secondary) / 0.10), hsl(var(--primary) / 0.08))" }}>
         <div className="absolute top-0 right-0 w-80 h-80 orb-secondary rounded-full blur-3xl opacity-25 pointer-events-none" />
         <div className="relative text-center px-10">
-          <img src={`${import.meta.env.BASE_URL}images/logo.png`} alt="Logo" className="w-16 h-16 mx-auto mb-5" />
+          <img src={`${import.meta.env.BASE_URL}kodmex-logo.png`} alt="Logo" className="w-16 h-16 mx-auto mb-5" />
           <h2 className="text-2xl font-extrabold text-foreground mb-2">Join Etoolspot</h2>
           <p className="text-sm text-muted-foreground leading-relaxed mb-8">Start for free. No credit card required.</p>
           <div className="flex flex-col gap-2.5 text-left">
@@ -67,7 +67,7 @@ export default function Signup() {
           className="w-full max-w-sm py-8"
         >
           <div className="lg:hidden text-center mb-8">
-            <img src={`${import.meta.env.BASE_URL}images/logo.png`} alt="Logo" className="w-10 h-10 mx-auto mb-2" />
+            <img src={`${import.meta.env.BASE_URL}kodmex-logo.png`} alt="Logo" className="w-10 h-10 mx-auto mb-2" />
             <span className="font-display font-bold text-lg text-primary">Etoolspot</span>
           </div>
 

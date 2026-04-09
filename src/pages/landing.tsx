@@ -80,7 +80,7 @@ export default function LandingPage() {
       <nav className="sticky top-0 z-50 flex justify-between items-center px-6 md:px-12 py-4"
         style={{ background: "hsl(var(--surface) / 0.8)", backdropFilter: "blur(20px)", borderBottom: "1px solid hsl(var(--border))" }}>
         <div className="flex items-center gap-2.5">
-          <img src={`${import.meta.env.BASE_URL}images/logo.png`} alt="Logo" className="w-8 h-8" />
+          <img src={`${import.meta.env.BASE_URL}kodmex-logo.png`} alt="Logo" className="w-8 h-8" />
           <span className="font-display font-bold text-lg text-primary">Etoolspot</span>
         </div>
 
