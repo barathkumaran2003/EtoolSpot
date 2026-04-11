@@ -7,6 +7,9 @@ import { initializeStorage } from "@/lib/mock-api";
 import GSTCalculator from "@/pages/tools/gst";
 import ExperienceCalculator from "@/pages/tools/experience";
 import UnlockPDF from "@/pages/tools/unlock-pdf";
+import ImageTool from "@/pages/tools/image-tool";
+import TestingTools from "./pages/tools/testing";
+
 // ONLY KEEP WHAT WE NEED
 import Tools from "@/pages/tools";
 import Login from "@/pages/login";
@@ -35,6 +38,8 @@ function Router() {
       <Route path="/tool/barcode" component={BarcodePage} />
       <Route path="/tool/privacy" component={PrivacyPage} />
       <Route path="/tool/text" component={TextPage} />
+      <Route path="/tool/image" component={ImageTool} />
+      <Route path="/tool/testing" component={TestingTools} />
 
       <Route path="/tool/esign-pdf" component={ESignProPDF} />
       <Route path="/login" component={Login} />

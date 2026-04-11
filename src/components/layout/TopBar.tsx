@@ -13,6 +13,8 @@ import {
   SunMedium,
   X,
 } from "lucide-react";
+
+import { ChevronDown } from "lucide-react";
 import { useTheme } from "@/hooks/use-theme";
 
 const navItems = [
@@ -26,10 +28,49 @@ const navItems = [
   { label: "Sign PDF", href: "/tool/esign-pdf", icon: FileSignature },
 ];
 
+const categories = [
+  {
+    label: "All Tools",
+    items: [
+      { label: "All Tools", href: "/" },
+    ],
+  },
+  {
+    label: "Generators",
+    items: [
+      { label: "QR Code", href: "/tool/qr" },
+      { label: "Barcode", href: "/tool/barcode" },
+      { label: "Text", href: "/tool/text" },
+       { label: "Image Editor", href: "/tool/image" },
+    ],
+  },
+  {
+    label: "Testing Tools",
+    items: [
+      { label: "Testing converter", href: "/tool/testing" },
+    ],
+  },
+  {
+    label: "Finance",
+    items: [
+      { label: "GST Calculator", href: "/tool/gst" },
+      { label: "Experience", href: "/tool/experience" },
+    ],
+  },
+  {
+    label: "Security",
+    items: [
+      { label: "Privacy", href: "/tool/privacy" },
+      { label: "Sign PDF", href: "/tool/esign-pdf" },
+    ],
+  },
+];
+
 export default function TopBar() {
   const [, navigate] = useLocation();
   const { theme, toggleTheme } = useTheme();
   const [mobileOpen, setMobileOpen] = useState(false);
+const [activeMenu, setActiveMenu] = useState<string | null>(null);
 
   const go = (href: string) => {
     setMobileOpen(false);
@@ -55,18 +96,57 @@ export default function TopBar() {
           </span>
         </button>
 
-        <nav className="hidden flex-1 items-center justify-center gap-1 overflow-x-auto px-4 md:flex">
-          {navItems.map(({ label, href }) => (
-            <button
-              key={href}
-              onClick={() => go(href)}
-              className="whitespace-nowrap rounded-xl px-3 py-2 text-sm font-medium text-muted-foreground transition hover:bg-white/10 hover:text-foreground"
-            >
-              {label}
-            </button>
-          ))}
-        </nav>
+       <nav
+  className="hidden flex-1 items-center justify-center gap-2 px-4 md:flex"
+  onMouseLeave={() => setActiveMenu(null)}
+>
 
+  {categories.map((cat) => (
+<div
+  key={cat.label}
+  className="relative"
+  onMouseEnter={() => setActiveMenu(cat.label)}
+>     
+<div className="absolute top-full left-0 w-full h-3"></div>
+
+ <button className="whitespace-nowrap rounded-xl px-3 py-2 text-sm font-medium text-muted-foreground transition hover:bg-white/10 hover:text-foreground flex items-center gap-1.5">
+  <span>{cat.label}</span>
+  <ChevronDown
+  size={13}
+  className={`mt-[1px] transition ${
+    activeMenu === cat.label ? "rotate-180" : ""
+  }`}
+/>
+
+</button>
+      {/* DROPDOWN */}
+<div
+  className={`absolute left-0 top-10 min-w-[220px] rounded-2xl border border-white/20 bg-white/80 p-2 shadow-xl backdrop-blur-xl transition-all   duration-200 dark:bg-[#0f172a]/80 ${
+    activeMenu === cat.label
+      ? "opacity-100 scale-100"
+      : "opacity-0 scale-95 pointer-events-none"
+  }`}
+>         
+
+    <div className="absolute -top-2 left-6 w-4 h-4 rotate-45 bg-white border-l border-t border-white/20 dark:bg-[#0f172a]"></div>
+
+
+
+        {cat.items.map((item) => (
+          <button
+            key={item.href}
+            onClick={() => go(item.href)}
+            className="block w-full rounded-xl px-4 py-2 text-left text-sm text-muted-foreground transition "
+          >
+            {item.label}
+          </button>
+        ))}
+      </div>
+
+    </div>
+  ))}
+
+</nav>
         <div className="flex items-center gap-2">
           <button
             onClick={toggleTheme}
